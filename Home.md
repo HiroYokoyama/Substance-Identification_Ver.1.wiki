@@ -11,3 +11,5 @@ When you find unknown white powder,
 4. Use a web camera to check what this powder is. (Just take from upside, not the side.)
 
 https://infallible-hamilton-8f12ae.netlify.com/
+
+It only watches how much powder were left in the beaker.
