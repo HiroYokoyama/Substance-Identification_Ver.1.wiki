@@ -2,6 +2,7 @@ Welcome to the Substance-Identification_Ver.1 wiki!
 
 This can identify NaCl, NaHCO3 and Citric Acid.
 Attension! I've only tested under 12 degrees celcius.
+It only watches how much powder were left in the beaker.
 
 Here's how to use;
 When you find unknown white powder,
@@ -11,5 +12,3 @@ When you find unknown white powder,
 4. Use a web camera to check what this powder is. (Just take from upside, not the side.)
 
 https://infallible-hamilton-8f12ae.netlify.com/
-
-It only watches how much powder were left in the beaker.
