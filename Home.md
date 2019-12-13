@@ -2,7 +2,7 @@ Welcome to the Substance-Identification_Ver.1 wiki!
 This can identify NaCl, NaHCO3 and Citric Acid.
 Attension! I've only tested under 12 degrees celcius.
 
-Here's the way to use.
+Here's how to use.
 
 When you find unknown white powder,
 1. Put 2.0 g of the powder to 50 mL beaker or similar container.
